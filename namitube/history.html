@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0f">
+  <title>Watch History — NamiTube</title>
+  <meta name="description" content="Your anime watch history on NamiTube. Resume where you left off.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHE6pMgjbJ6YDLaMAtDUZCs6Zhkvxl0_fQnb0c0ZCmJOYRB_4N8dQ0ZWosBq_sZPK2wFel2E43Z2meo25JL3i7IZYkJ35FZ7lZ_BZfwlWofAKGhF1gWpFsxofeGUr87Peu6s7xtgvJMnrbtNnd4vJPtB7uG3L_wJ9tT8PKRCh-PXSxlyY9Ufn8OAzDY_Y/s320/NamiTube%20Original%20Favicon.png">
+  <meta name="view-transition" content="same-origin">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="history">
+  <main id="main-content" role="main">
+    <div class="user-profile-hero" style="text-align:left;padding:clamp(32px,5vw,56px) clamp(20px,5vw,64px);">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <div>
+          <h1 style="font-family:var(--font-display);font-size:clamp(1.5rem,4vw,2rem);font-weight:700;margin-bottom:6px;">Watch History</h1>
+          <p style="color:var(--text-secondary);font-size:0.9rem;">Resume where you left off</p>
+        </div>
+        <button class="btn btn-ghost" id="clearHistoryBtn">
+          Clear All History
+        </button>
+      </div>
+    </div>
+    <div class="page-section" style="padding-top:24px;">
+      <div class="card-grid-wide" id="historyGrid"></div>
+    </div>
+  </main>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/history.js"></script>
+</body>
+</html>
